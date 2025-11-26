@@ -1,0 +1,41 @@
+# Ignore Python cache and virtual environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+
+# Ignore Node.js dependencies and build artifacts
+node_modules/
+dist/
+build/
+
+# Ignore lock files if not needed
+*.lock
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE settings
+.vscode/
+.idea/
+
+# Ignore logs and temporary files
+*.log
+*.tmp
+
+# Ignore coverage and test reports
+coverage/
+*.coverage
+
+# Ignore React specific files
+react-app-updated/.env
+react-app-updated/.next/
+react-app-updated/out/
+
+# Ignore MCP specific files
+mcp_cloude/.env
+mcp_cloude/.python-version
+mcp_cloude/uv.lock
